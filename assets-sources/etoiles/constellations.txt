@@ -1,0 +1,91 @@
+# Tracé des 88 constellations. Une ligne : code | nom français | chaînes d'étoiles.
+# Étoile : lettre de Bayer (Alp, Bet…, avec indice éventuel : Pi3) ou numéro de Flamsteed ; « .Cst » si elle
+# appartient à une autre constellation. Sans indice, la plus brillante des homonymes est prise.
+And|Andromède|Alp-Del-Bet-Gam, Bet-Mu-Nu-Phi-51, Del-Eps-Zet-Eta
+Ant|Machine pneumatique|Eps-Alp-Iot
+Aps|Oiseau de paradis|Alp-Del-Gam-Bet
+Aqr|Verseau|Eps-Mu-Bet-Alp-Pi-Zet-Eta, Alp-Gam-Zet, Alp-The-Lam-Phi-Psi1, Lam-Tau2-Del-88
+Aql|Aigle|Alp-Gam-Zet-Del-Lam, Alp-Bet-The-Eta-Del, Zet-Eps
+Ara|Autel|Alp-Bet-Gam-Del-Eta-Zet-Eps-Alp
+Ari|Bélier|Gam-Bet-Alp-41
+Aur|Cocher|Alp-Bet-The-Bet.Tau-Iot-Alp, Alp-Eps-Zet, Bet-Del-Alp
+Boo|Bouvier|Alp-Eps-Del-Bet-Gam-Rho-Alp, Alp-Eta, Alp-Zet
+Cae|Burin|Del-Alp-Bet-Gam
+Cam|Girafe|Gam-Alp-Bet-7
+Cnc|Cancer|Iot-Gam-Del-Alp, Del-Bet
+CVn|Chiens de chasse|Alp-Bet
+CMa|Grand Chien|Bet-Alp-Omi2-Del-Eta, Del-Sig-Eps-Zet, Alp-Iot-Gam-The
+CMi|Petit Chien|Alp-Bet-Gam
+Cap|Capricorne|Alp-Bet-Psi-Ome-Zet-Eps-Del-Gam-Iot-The-Bet
+Car|Carène|Alp-Bet-Ome-The-Iot-Eps-Chi
+Cas|Cassiopée|Bet-Alp-Gam-Del-Eps
+Cen|Centaure|Alp-Bet-Eps-Zet-Mu-Nu-The, Nu-Iot, Zet-Eta-Kap, Eps-Gam-Sig-Del-Pi
+Cep|Céphée|Alp-Bet-Gam-Iot-Del-Zet-Alp, Bet-Iot, Alp-Eta-The
+Cet|Baleine|Alp-Gam-Del-Omi-Zet-Tau-Bet-Iot-Eta-The-Zet, Gam-Xi2-Mu-Lam-Alp
+Cha|Caméléon|Alp-Gam-Eps-Bet-Del-Gam
+Cir|Compas|Bet-Alp-Gam
+Col|Colombe|Eps-Alp-Bet-Eta, Bet-Gam-Del
+Com|Chevelure de Bérénice|Alp-Bet-Gam
+CrA|Couronne australe|Eps-Gam-Alp-Bet-Del-The
+CrB|Couronne boréale|The-Bet-Alp-Gam-Del-Eps-Iot
+Crv|Corbeau|Alp-Eps-Bet-Del-Gam-Eps
+Crt|Coupe|Alp-Bet-Gam-Del-Alp, Del-Eps-The, Gam-Zet-Eta
+Cru|Croix du Sud|Alp-Gam, Bet-Del
+Cyg|Cygne|Alp-Gam-Eta-Bet, Zet-Eps-Gam-Del-Iot-Kap
+Del|Dauphin|Eps-Bet-Alp-Gam-Del-Bet
+Dor|Dorade|Gam-Alp-Zet-Bet-Del
+Dra|Dragon|Lam-Kap-Alp-Iot-The-Eta-Zet-Chi-Eps-Del-Xi-Nu-Bet-Gam-Xi
+Equ|Petit Cheval|Alp-Bet-Del-Gam
+Eri|Éridan|Bet-Ome-Mu-Nu-Omi1-Gam-Pi-Del-Eps-Zet-Eta-Tau1-Tau3-Tau4-Tau5-Tau6-Tau9-Ups1-Ups2-43-41-The-Iot-Kap-Phi-Chi-Alp
+For|Fourneau|Alp-Bet-Nu
+Gem|Gémeaux|Alp-Tau-Eps-Mu-Eta-1, Eps-Nu, Bet-Ups-Del-Zet-Gam, Del-Lam-Xi, The-Tau-Iot-Ups
+Gru|Grue|Gam-Lam-Del-Bet-Eps-Zet, Alp-Bet
+Her|Hercule|Eps-Zet-Eta-Pi-Eps-Del-Alp-Bet-Zet, Bet-Gam, Pi-Rho-The-Iot, Eta-Sig-Tau-Phi, Del-Lam-Mu-Xi-Omi
+Hor|Horloge|Alp-Iot-Eta-Zet-Mu-Bet
+Hya|Hydre|Zet-Eps-Del-Sig-Eta-Zet-The-Iot-Alp-Ups1-Lam-Mu-Nu-Chi1-Xi-Bet-Gam-Pi
+Hyi|Hydre mâle|Bet-Gam-Eps-Del-Alp-Bet
+Ind|Indien|Bet-Alp-The-Del
+Lac|Lézard|1-6-2-5-4-Alp-Bet
+Leo|Lion|Alp-Eta-Gam-Zet-Mu-Eps, Gam-Del-Bet-The-Alp, Del-The
+LMi|Petit Lion|46-Bet-21-10
+Lep|Lièvre|Mu-Alp-Zet-Eta, Mu-Eps-Bet-Alp, Bet-Gam-Del-Alp, Kap-Mu-Lam
+Lib|Balance|Sig-Alp-Bet-Gam-Ups-Tau, Alp-Gam
+Lup|Loup|Zet-Alp-Bet-Del-Phi1-Chi, Del-Gam-Eta-Chi, Gam-Eps-Kap1-Zet
+Lyn|Lynx|Alp-38-31-21-15-2
+Lyr|Lyre|Alp-Zet-Del-Gam-Bet-Zet-Eps-Alp
+Men|Table|Alp-Gam-Eta-Bet
+Mic|Microscope|Alp-Gam-Eps-The
+Mon|Licorne|Alp-Zet-Del-Bet-Gam, Del-18-13-15, 13-Eps
+Mus|Mouche|Lam-Eps-Alp-Bet-Del-Gam-Alp
+Nor|Règle|Gam-Eps-Del-Eta-Gam
+Oct|Octant|Nu-Bet-Del-Nu
+Oph|Ophiuchus|Alp-Kap-Del-Eps-Zet-Eta-Bet-Alp, Eta-Xi-The, Bet-Gam-Nu
+Ori|Orion|Alp-Gam-Del-Eps-Zet-Alp, Zet-Kap-Bet-Del, Alp-Lam-Gam, Gam-Pi3-Pi2-Pi1, Pi3-Pi4-Pi5-Pi6, Alp-Mu-Xi-Chi2, Xi-Nu-Chi1
+Pav|Paon|Alp-Bet-Eps-Zet-Eta-Pi-Xi-Lam-Del-Alp, Bet-Del
+Peg|Pégase|Alp-Bet-Alp.And-Gam-Alp-Xi-Zet-The-Eps, Bet-Eta-Pi, Bet-Mu-Lam-Iot-Kap
+Per|Persée|Eta-Gam-Alp-Del-Eps-Xi-Zet-Omi, Alp-Kap-Bet-Rho
+Phe|Phénix|Eps-Alp-Bet-Gam-Del-Zet-Bet-Eps
+Pic|Peintre|Alp-Gam-Bet
+Psc|Poissons|Alp-Nu-Mu-Zet-Eps-Del-Ome-Iot-The-Gam-Kap-Lam-Iot, Alp-Omi-Eta-Chi-Phi-Ups-Tau-Phi
+PsA|Poisson austral|Alp-Eps-Eta-The-Iot-Mu-Bet-Gam-Del-Alp
+Pup|Poupe|Zet-Sig-Tau-Nu-Pi-Xi-Rho-Zet
+Pyx|Boussole|Bet-Alp-Gam
+Ret|Réticule|Alp-Bet-Del-Eps-Alp
+Sge|Flèche|Gam-Del-Alp, Del-Bet
+Sgr|Sagittaire|Gam-Del-Eps-Gam, Mu-Lam-Del-Phi-Lam, Phi-Sig-Tau-Zet-Phi, Zet-Eps
+Sco|Scorpion|Bet-Del-Pi-Rho, Del-Sig-Alp-Tau-Eps-Mu1-Zet2-Eta-The-Iot1-Kap-Lam-Ups
+Scl|Sculpteur|Alp-Iot-Del-Gam-Bet
+Sct|Écu de Sobieski|Alp-Bet-Del-Gam-Alp
+Ser|Serpent|Iot-Kap-Gam-Bet-Iot, Bet-Del-Alp-Eps-Mu, Nu-Xi-Omi-Eta-The
+Sex|Sextant|Gam-Alp-Bet-Del
+Tau|Taureau|Zet-Alp-The-Gam-Del-Eps-Bet, Gam-Lam-Xi-Omi
+Tel|Télescope|Eps-Alp-Zet
+Tri|Triangle|Alp-Bet-Gam-Alp
+TrA|Triangle austral|Alp-Bet-Gam-Alp
+Tuc|Toucan|Alp-Gam-Bet-Zet-Eps-Gam
+UMa|Grande Ourse|Eta-Zet-Eps-Del-Gam-Bet-Alp-Del, Alp-23-Omi, 23-Ups-Bet, Ups-The-Iot, The-Kap, Gam-Chi-Psi-Mu-Lam, Chi-Nu-Xi
+UMi|Petite Ourse|Alp-Del-Eps-Zet-Bet-Gam-Eta-Zet
+Vel|Voiles|Gam-Del-Kap-Phi-Mu-Psi-Lam-Gam
+Vir|Vierge|Nu-Bet-Eta-Gam-The-Alp, Gam-Del-Eps, Del-Zet-Alp, Zet-Tau-109, Alp-Iot-Mu
+Vol|Poisson volant|Alp-Eps-Del-Gam-Zet-Eps, Alp-Bet-Eps
+Vul|Petit Renard|Alp-13

@@ -1,0 +1,43 @@
+{
+  "nom": "Pirate",
+  "coque": {
+    "couleur": "#1b1612",
+    "haut": "#2a2017",
+    "bande": "#8e1b1b",
+    "carene": "#0c0c0c",
+    "lisere": "#c9a227",
+    "motifs": [{ "type": "bordages", "couleur": "#6b4a2b" }],
+    "finition": "mat",
+    "decors": [
+      { "image": "tete-de-mort.svg", "position": [0.12, 0.55], "taille": 1.3 },
+      { "image": "nom.svg", "position": [0.5, 0.6], "taille": 6 }
+    ]
+  },
+  "pont": { "couleur": "#6b4f33", "motif": "lattes" },
+  "mat": { "couleur": "#1a1512" },
+  "appendices": { "couleur": "#1a1512", "finition": "mat" },
+  "voiles": {
+    "toile": "#211d1a",
+    "translucidite": 0.12,
+    "bordures": "#c9a227",
+    "pieces": true,
+    "effilochee": 0.5,
+    "logos": [
+      { "voile": "gv", "image": "tete-de-mort.svg", "position": [0.45, 0.55], "taille": 0.75, "opacite": 0.92 },
+      { "voile": "spi", "image": "tete-de-mort.svg", "position": [0.5, 0.5], "taille": 0.55 }
+    ]
+  },
+  "pavillon": { "image": "pavillon.svg" },
+  "fanal": { "couleur": "#ffb347" },
+  "interieur": {
+    "parois": "#7a5232",
+    "motif": "bois",
+    "sol": "#3b2a1c",
+    "siege": "#5a1414",
+    "pouf": "#8e1b1b",
+    "capote": "#5b4330",
+    "lumiere": "#ffae4a",
+    "images": [{ "image": "carte-tresor.svg", "mur": "cloison", "position": [-0.5, 0.3], "taille": 0.42 }],
+    "mascottes": ["perroquet", "lanterne"]
+  }
+}

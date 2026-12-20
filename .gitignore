@@ -1,0 +1,23 @@
+# Dépendances et fichiers générés
+node_modules
+dist
+*.tsbuildinfo
+*.log
+
+# Configuration locale et secrets (le modèle .env.example, lui, se partage)
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# Modèles 3D sources : 776 Mo, dont une archive de 296 Mo (GitHub refuse plus de 100 Mo par fichier).
+# À sauvegarder ailleurs. Les modèles utilisés par l'appli sont dans public/models/.
+assets-sources/models/
+
+# Système et éditeurs
+.DS_Store
+Thumbs.db
+*.swp
+.idea
+.vscode
+__pycache__

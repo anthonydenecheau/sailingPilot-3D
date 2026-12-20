@@ -1,0 +1,7 @@
+node_modules
+dist
+assets-sources
+.env
+.env.*
+.claude
+*.log

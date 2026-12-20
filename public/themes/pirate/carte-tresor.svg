@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="800" height="560">
+  <defs>
+    <radialGradient id="p" cx="50%" cy="50%" r="70%">
+      <stop offset="0" stop-color="#ecd9a8"/>
+      <stop offset="0.7" stop-color="#d8bb7c"/>
+      <stop offset="1" stop-color="#9c7440"/>
+    </radialGradient>
+  </defs>
+  <!-- Parchemin aux bords déchirés -->
+  <path d="M14 22 L60 12 L96 20 L140 9 L190 18 L232 8 L280 17 L330 10 L388 20 L382 70 L392 118 L380 160 L391 214 L384 266 L330 258 L286 270 L236 260 L190 272 L140 262 L92 271 L44 262 L10 268 L18 214 L8 166 L19 118 L9 70 Z" fill="url(#p)" stroke="#6e4b22" stroke-width="2"/>
+  <!-- Île principale -->
+  <path d="M120 110 C140 78 200 70 236 92 C268 110 300 104 312 132 C324 162 288 196 246 200 C204 206 196 226 158 214 C120 202 92 176 100 146 C104 130 110 122 120 110 Z" fill="#c9a76a" stroke="#6e4b22" stroke-width="2.5"/>
+  <path d="M150 130 l10 -18 l10 18 z M176 124 l9 -15 l9 15 z" fill="#7a5a2e"/>
+  <!-- Palmiers -->
+  <g stroke="#4e5f2a" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M262 170 q4 -16 0 -28"/>
+    <path d="M262 142 q-12 -6 -20 2 M262 142 q12 -6 20 2 M262 142 q-4 -10 -14 -12 M262 142 q6 -10 16 -10"/>
+  </g>
+  <!-- Îlots -->
+  <ellipse cx="60" cy="210" rx="18" ry="9" fill="#c9a76a" stroke="#6e4b22" stroke-width="2"/>
+  <ellipse cx="340" cy="60" rx="22" ry="11" fill="#c9a76a" stroke="#6e4b22" stroke-width="2"/>
+  <!-- Chemin pointillé jusqu'au trésor -->
+  <path d="M40 60 C90 70 100 120 140 150 C170 172 200 150 226 168" fill="none" stroke="#8e1b1b" stroke-width="3.5" stroke-dasharray="9 7" stroke-linecap="round"/>
+  <g stroke="#8e1b1b" stroke-width="6" stroke-linecap="round">
+    <line x1="220" y1="160" x2="236" y2="176"/>
+    <line x1="236" y1="160" x2="220" y2="176"/>
+  </g>
+  <!-- Rose des vents -->
+  <g transform="translate(340 210)" stroke="#6e4b22" stroke-width="1.5">
+    <circle r="30" fill="none"/>
+    <path d="M0 -36 L7 0 L0 36 L-7 0 Z" fill="#6e4b22"/>
+    <path d="M-36 0 L0 7 L36 0 L0 -7 Z" fill="#ecd9a8"/>
+    <text y="-40" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#6e4b22" stroke="none">N</text>
+  </g>
+  <!-- Vagues -->
+  <g stroke="#6e4b22" stroke-width="1.6" fill="none" opacity="0.7">
+    <path d="M40 120 q8 -6 16 0 q8 6 16 0"/>
+    <path d="M300 240 q8 -6 16 0 q8 6 16 0"/>
+    <path d="M70 250 q8 -6 16 0 q8 6 16 0"/>
+  </g>
+</svg>

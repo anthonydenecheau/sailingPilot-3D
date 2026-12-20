@@ -1,0 +1,49 @@
+{
+  "nom": "Poséidon",
+  "coque": {
+    "couleur": "#139aa3",
+    "haut": "#0a2348",
+    "bande": "#d4af37",
+    "carene": "#0b1a2a",
+    "lisere": "#d4af37",
+    "motifs": [
+      { "type": "ecailles", "couleur": "#bff0ee" },
+      { "type": "grecque", "couleur": "#d4af37" }
+    ],
+    "finition": "brillant",
+    "decors": [
+      { "image": "trident-etrave.svg", "position": [0.13, 0.45], "taille": 3.2, "versEtrave": true },
+      { "image": "nom.svg", "position": [0.55, 0.42], "taille": 5.5 }
+    ]
+  },
+  "pont": { "couleur": "#8a9aa6" },
+  "mat": { "couleur": "#0d1b2e" },
+  "appendices": { "couleur": "#b07a3c", "finition": "metal" },
+  "voiles": {
+    "toile": "#f4f1ea",
+    "bas": "#7fcfc4",
+    "translucidite": 0.6,
+    "bordures": "#b8902f",
+    "logos": [
+      { "voile": "gv", "image": "trident.svg", "position": [0.42, 0.55], "taille": 0.32 },
+      { "voile": "spi", "image": "vague.svg", "position": [0.5, 0.42], "taille": 0.6 },
+      { "voile": "foc", "image": "trident.svg", "position": [0.38, 0.32], "taille": 0.18, "opacite": 0.85 }
+    ]
+  },
+  "pavillon": { "image": "pavillon.svg" },
+  "sillage": { "lueur": "#2fd6ff" },
+  "interieur": {
+    "parois": "#e9e4ee",
+    "motif": "nacre",
+    "sol": "#0d2a44",
+    "siege": "#0a2348",
+    "pouf": "#139aa3",
+    "capote": "#0a2348",
+    "lumiere": "#2fd6ff",
+    "images": [
+      { "image": "trident.svg", "mur": "cloison", "position": [0.55, 0.5], "taille": 0.28 },
+      { "image": "vague.svg", "mur": "babord", "position": [0, 0.5], "taille": 0.45 }
+    ],
+    "mascottes": ["coquillage"]
+  }
+}

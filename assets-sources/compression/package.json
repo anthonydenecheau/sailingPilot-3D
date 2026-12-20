@@ -1,0 +1,13 @@
+{
+  "name": "vr3d-compression-modeles",
+  "private": true,
+  "type": "module",
+  "description": "Outil de compression des modèles 3D, à part pour ne pas alourdir l'appli ni l'image Docker.",
+  "dependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "meshoptimizer": "^1.3.0",
+    "sharp": "^0.35.6"
+  }
+}
